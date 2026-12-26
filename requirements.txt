@@ -1,0 +1,12 @@
+# PROPOSED reproduction environment, not verified historical Colab versions.
+# Replace with the authentic environment using scripts/capture_environment.py
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.5.2
+scipy==1.14.1
+joblib==1.4.2
+threadpoolctl==3.5.0
+matplotlib==3.9.2
+requests==2.32.3
+ipywidgets==8.1.5
+ipython==8.29.0

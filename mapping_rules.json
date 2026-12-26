@@ -1,0 +1,68 @@
+{
+  "provenance": "Transcribed from supplied notebook Phase 6 Step 6.2 outputs; not the original frozen JSON; export the original for archive checksums.",
+  "attack_version": "20.1",
+  "status": "reference_transcription_not_original_frozen",
+  "supported_mappings_count_on_test": 0,
+  "test_tentative_mappings": 5,
+  "thresholds": {
+    "dos_min_sload": 200000000.0,
+    "dos_min_ct_dst_ltm": 18.0,
+    "recon_min_ct_src_ltm": 19.0,
+    "recon_max_spkts": 10.0
+  },
+  "rules": [
+    {
+      "rule_id": "DOS_01",
+      "predicted_category": "DoS",
+      "conditions": [
+        {
+          "feature": "dur",
+          "operator": ">",
+          "value": 0.0
+        },
+        {
+          "feature": "sload",
+          "operator": ">=",
+          "value": 200000000.0
+        },
+        {
+          "feature": "ct_dst_ltm",
+          "operator": ">=",
+          "value": 18.0
+        }
+      ],
+      "candidate_technique_ids": [
+        "T1498"
+      ],
+      "candidate_tactics": [
+        "Impact"
+      ],
+      "mapping_status": "tentative"
+    },
+    {
+      "rule_id": "RECON_01",
+      "predicted_category": "Reconnaissance",
+      "conditions": [
+        {
+          "feature": "ct_src_ltm",
+          "operator": ">=",
+          "value": 19.0
+        },
+        {
+          "feature": "spkts",
+          "operator": "<=",
+          "value": 10.0
+        }
+      ],
+      "candidate_technique_ids": [
+        "T1046",
+        "T1595"
+      ],
+      "candidate_tactics": [
+        "Discovery",
+        "Reconnaissance"
+      ],
+      "mapping_status": "tentative"
+    }
+  ]
+}

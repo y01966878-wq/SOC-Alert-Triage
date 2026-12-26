@@ -1,0 +1,54 @@
+{
+  "provenance": "Transcribed from the supplied executed notebook; original Drive frozen JSON must be exported for byte-for-byte reproduction.",
+  "seed_development_splits": 42,
+  "seed_tie_sensitivity": 10361,
+  "split_folds": 7,
+  "mitre_attack_enterprise_version": "20.1",
+  "candidate_definition": "binary_prediction_equals_1",
+  "selected_binary_classifier": "random_forest",
+  "selected_multiclass_classifier": "decision_tree",
+  "scoring_formula": "P = 0.30*C + 0.30*S + 0.20*M + 0.20*I",
+  "weights": {
+    "C": 0.3,
+    "S": 0.3,
+    "M": 0.2,
+    "I": 0.2
+  },
+  "priority_band_thresholds": {
+    "high_gte": 0.75,
+    "medium_gte": 0.5
+  },
+  "investigation_budgets_pct": [
+    5,
+    10,
+    20
+  ],
+  "top_k": "ceil(candidate_count * budget_pct / 100)",
+  "tie_breaking": "priority_descending_then_record_id_ascending",
+  "labels_for_ranking": "not used; used for evaluation only",
+  "observed_partition_sizes": {
+    "fit": 125312,
+    "validation": 24415,
+    "calibration": 25614,
+    "official_test": 82332
+  },
+  "observed_candidate_sizes": {
+    "validation": 17150,
+    "test": 56199
+  },
+  "original_frozen_artifacts_required": true,
+  "service_based_impact": {
+    "provenance": "Notebook Phase 7 Step 7.3",
+    "service_impact": {
+      "dns": 0.9,
+      "http": 0.85,
+      "ssl": 0.85,
+      "ssh": 0.75,
+      "ftp": 0.65,
+      "ftp-data": 0.65,
+      "smtp": 0.6
+    },
+    "other_identified": 0.45,
+    "unknown": 0.35
+  }
+}

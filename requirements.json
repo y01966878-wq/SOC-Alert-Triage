@@ -1,0 +1,18 @@
+{
+  "environment_status": "PROPOSED ONLY, NOT HISTORICALLY VERIFIED",
+  "historical_version_pin_verification": "The supplied executed notebook does not contain the exact original Colab pip freeze. Do not claim these pins are the original environment.",
+  "proposed_versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.5.2",
+    "scipy": "1.14.1",
+    "joblib": "1.4.2",
+    "threadpoolctl": "3.5.0",
+    "matplotlib": "3.9.2",
+    "requests": "2.32.3",
+    "ipywidgets": "8.1.5",
+    "ipython": "8.29.0"
+  },
+  "how_to_finalize": "In the original experiment Colab runtime run: python -m pip freeze > requirements.txt. Review output; commit the real pin file and update this JSON with its provenance.",
+  "notebook_extension_status": "Original supplied notebook ends at Phase 13.2. Follow-up Steps 11.6, 11.7, 11.8 and saved results must be added from the original work."
+}

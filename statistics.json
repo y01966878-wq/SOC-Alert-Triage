@@ -1,0 +1,100 @@
+{
+  "source": "Executed output cells of Practical_SOC_Alert_Triage.ipynb; specifically Phase 3.2, 6.4, 10.1\u201310.3, 11.4, 13.2. Other analyses described in thesis but absent from supplied notebook are separately identified.",
+  "partition_counts": {
+    "training": 175341,
+    "test": 82332,
+    "fit": 125312,
+    "validation": 24415,
+    "calibration": 25614
+  },
+  "final_test_binary": {
+    "selected_model": "random_forest",
+    "malicious_recall_pct": 99.14,
+    "false_positive_rate_pct": 30.43,
+    "macro_f1": 0.8503,
+    "true_positive": 44940,
+    "false_positive": 11259,
+    "true_negative": 25741,
+    "false_negative": 392
+  },
+  "final_test_multiclass": {
+    "selected_model": "decision_tree",
+    "development_validation_macro_f1": 0.6169,
+    "final_test_macro_f1": 0.4898,
+    "final_test_weighted_f1": 0.7783,
+    "logistic_regression_macro_f1_test": 0.341,
+    "svm_macro_f1_test": 0.3967
+  },
+  "attack_mapping": {
+    "validation_candidates": 17150,
+    "validation_tentative": 45,
+    "validation_supported": 0,
+    "final_test_candidates": 56199,
+    "test_tentative": 5,
+    "test_supported": 0,
+    "test_unmapped": 56194,
+    "test_tentative_coverage_pct": 0.0089
+  },
+  "ranking_test": {
+    "budget_percent": [
+      5,
+      10,
+      20
+    ],
+    "top_k": [
+      2810,
+      5620,
+      11240
+    ],
+    "weighted_precision_pct": [
+      99.395,
+      95.534,
+      97.518
+    ],
+    "severity_precision_pct": [
+      94.235,
+      97.117,
+      97.509
+    ],
+    "additional_malicious_top5": 145,
+    "comparison": "Same 56,199 candidate records"
+  },
+  "overlap": {
+    "test_records_overlapping_training": 8541,
+    "test_records_nonoverlap": 73791,
+    "candidate_records_overlapping_training": 7570,
+    "candidate_records_nonoverlap": 48629,
+    "candidate_nonoverlap_malicious": 37883,
+    "candidate_nonoverlap_normal": 10746,
+    "nonoverlap_weighted_precision_pct": [
+      99.712,
+      94.839,
+      97.131
+    ],
+    "nonoverlap_severity_precision_pct": [
+      93.38,
+      96.689,
+      97.131
+    ]
+  },
+  "backup": {
+    "backup_files": 202,
+    "figures": 30,
+    "research_sources": 13,
+    "backup_checks_passed": 9
+  },
+  "followup_analyses_not_present_in_uploaded_notebook": {
+    "parameter_sensitivity_step_11_6": "Thesis describes results; original executed cells are not included in supplied notebook.",
+    "paired_bootstrap_step_11_7": {
+      "thesis_reported_difference_pp": 5.1601,
+      "thesis_reported_95pct_CI_pp": [
+        4.234,
+        6.121
+      ],
+      "thesis_reported_repetitions": 1000,
+      "source": "Thesis and prior experiment reports; not independently reproduced by this package"
+    },
+    "without_severity_independent_verification_step_11_8": "Thesis describes 1,000 random-cutoff simulations per budget; original executed cells are not included in supplied notebook."
+  },
+  "interpretation": "The statistics are recorded outputs, not proof of independent rerun. Accuracy is restricted to offline UNSW-NB15; no measured SOC workload improvement."
+}
